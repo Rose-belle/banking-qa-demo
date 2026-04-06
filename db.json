@@ -1,0 +1,18 @@
+{
+  "accounts": [
+    { "id": 1, "owner": "Alice", "balance": 5000.00, "currency": "USD", "status": "active" },
+    { "id": 2, "owner": "Bob", "balance": 1200.50, "currency": "KES", "status": "active" },
+    { "id": 3, "owner": "Charlie", "balance": 0.00, "currency": "USD", "status": "active" },
+    { "id": 4, "owner": "Diana", "balance": 9999.99, "currency": "USD", "status": "frozen" }
+  ],
+  "transactions": [
+    { "id": 1, "from_account": 1, "to_account": 2, "amount": 200.00, "status": "completed", "timestamp": "2026-01-01T10:00:00Z" },
+    { "id": 2, "from_account": 2, "to_account": 3, "amount": 50.00, "status": "completed", "timestamp": "2026-01-02T11:00:00Z" },
+    { "id": 3, "from_account": 1, "to_account": 3, "amount": 100.00, "status": "pending", "timestamp": "2026-01-03T12:00:00Z" }
+  ],
+  "users": [
+    { "id": 1, "username": "alice", "email": "alice@bank.com", "account_id": 1, "role": "customer" },
+    { "id": 2, "username": "bob", "email": "bob@bank.com", "account_id": 2, "role": "customer" },
+    { "id": 3, "username": "admin", "email": "admin@bank.com", "account_id": null, "role": "admin" }
+  ]
+}
